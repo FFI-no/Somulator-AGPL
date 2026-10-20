@@ -1,4 +1,4 @@
-# Somulator 3.40
+# Somulator 3.42
 
 | Platform | Upstream source | Version (tag) | Modified files |
 |---|---|---|---|
